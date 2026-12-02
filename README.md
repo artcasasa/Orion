@@ -1,5 +1,7 @@
 # Orion
 
+> **My working copy.** I am taking Alex Djalali's course, Professional Software Engineering for AI and Distributed Systems, and this is my copy of Orion. I evolve it week by week as the course goes.
+
 Orion is a small distributed AI platform. It ingests transcripts, summarizes them with a language model through a queue and a worker, and lets you query the results.
 
 **It is deliberately imperfect.** Orion is the system students inherit in the course [Professional Software Engineering for AI and Distributed Systems](https://github.com/alexdjalali/professional-software-engineering). Start with Week 1. Use it as a GitHub template (or fork it) and evolve your copy.
